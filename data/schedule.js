@@ -1,10 +1,10 @@
 // DATAS
-const FUVEST_DATE = new Date('2026-11-08T08:00:00');
-const ENEM_DATE = new Date('2026-11-01T08:00:00');
-const INICIO = new Date('2026-04-13T00:00:00'); // inicio semana 2
+export const FUVEST_DATE = new Date('2026-11-08T08:00:00');
+export const ENEM_DATE = new Date('2026-11-01T08:00:00');
+export const INICIO = new Date('2026-04-13T00:00:00'); // inicio semana 2
 
 // LEITURAS
-const LEITURAS = [
+export const LEITURAS = [
   { titulo: 'Opúsculo Humanitário', ano: '1853', autor: 'Nísia Floresta' },
   { titulo: 'Nebulosas', ano: '1872', autor: 'Narcisa Amália' },
   { titulo: 'Memórias de Martha', ano: '1899', autor: 'Julia Lopes de Almeida' },
@@ -17,13 +17,13 @@ const LEITURAS = [
 ];
 
 // MODELO DE CONTEUDO CENTRAL
-const SOURCE_PRIORITY = ['pedro-assad', 'alternativo'];
-const VIDEO_COMPLETION_RULES = {
+export const SOURCE_PRIORITY = ['pedro-assad', 'alternativo'];
+export const VIDEO_COMPLETION_RULES = {
   percentToComplete: 90,
   minimumMinutesToComplete: 40,
 };
 
-const DISCIPLINAS = [
+export const DISCIPLINAS = [
   { id: 'quimica', label: 'Química', icon: '🧪', cls: 'q', emphasis: 'maxima', examFocus: ['fuvest', 'enem'] },
   { id: 'portugues', label: 'Português', icon: '📖', cls: 'p', emphasis: 'alta', examFocus: ['fuvest', 'enem'] },
   { id: 'matematica', label: 'Matemática', icon: '📐', cls: 'm', emphasis: 'estrategica', examFocus: ['fuvest', 'enem'] },
@@ -46,7 +46,7 @@ const DISCIPLINA_ALIAS = {
   'Descanso + revisão leve': 'fuvest',
 };
 
-const ROADMAPS = {
+export const ROADMAPS = {
   quimica: {
     levels: [
       { id: 'base', label: 'Nível 1: Base', topics: ['Estequiometria', 'Ligações químicas', 'Soluções'] },
@@ -147,7 +147,7 @@ const ROADMAPS = {
   },
 };
 
-const VIDEO_SEED_INPUT = [
+export const VIDEO_SEED_INPUT = [
   { id: 'pedro-assad-01', url: 'https://youtu.be/_EmywnyCOM0', source: 'pedro-assad', title: 'Toda a Matemática do ENEM em 12 horas', disciplineId: 'matematica', kind: 'aulao', level: 'avancado' },
   { id: 'pedro-assad-02', url: 'https://youtu.be/M58XvuZ4Zy8', source: 'pedro-assad', title: 'Toda a Física do ENEM em 12 horas', disciplineId: null, kind: 'aulao', level: null },
   { id: 'pedro-assad-03', url: 'https://youtu.be/JQfJMJrV5Bk', source: 'pedro-assad', title: 'Matemática do ensino fundamental para o ENEM', disciplineId: 'matematica', kind: 'aulao', level: 'base' },
@@ -378,7 +378,7 @@ function enrichSlot(slot, semanaNum, diaId, slotIndex) {
   };
 }
 
-const SEMANAS = LEGACY_SEMANAS.map(semana => ({
+export const SEMANAS = LEGACY_SEMANAS.map(semana => ({
   ...semana,
   dias: semana.dias.map(dia => ({
     ...dia,
